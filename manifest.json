@@ -1,0 +1,77 @@
+{
+  "background_color": "#ffffff",
+  "description": "Sign up to our automated email sequence  to learn who we are, what we do &amp;amp; how we can help you. \n\nOBA is built &amp;amp; designed for marketers looking to become profitable online.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Online Business Advice",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Online Business Advice",
+  "start_url": "/https://www.onlinebusinessadvice.net/account/blank-4",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "https://static.wixstatic.com/media/73b70a_690b7bc45b8d4e878a38514bbf38e33c~mv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/73b70a_690b7bc45b8d4e878a38514bbf38e33c~mv2.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "isSquare": true,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 192,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": true
+    },
+    {
+      "src": "https://static.wixstatic.com/media/73b70a_690b7bc45b8d4e878a38514bbf38e33c~mv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/73b70a_690b7bc45b8d4e878a38514bbf38e33c~mv2.png",
+      "type": "image/png",
+      "sizes": "32x32",
+      "isSquare": true,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 32,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://static.wixstatic.com/media/73b70a_690b7bc45b8d4e878a38514bbf38e33c~mv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/73b70a_690b7bc45b8d4e878a38514bbf38e33c~mv2.png",
+      "type": "image/png",
+      "sizes": "180x180",
+      "isSquare": true,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 180,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://static.wixstatic.com/media/73b70a_318a06a1430f4ee887f1f9118fd573b7~mv2.png/v1/fit/w_2500,h_1330,al_c/73b70a_318a06a1430f4ee887f1f9118fd573b7~mv2.png",
+      "isSquare": false,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://www.onlinebusinessadvice.net/favicon.ico",
+      "type": "image/x-icon",
+      "sizes": "192x192",
+      "isSquare": true,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 192,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": true
+    }
+  ]
+}
